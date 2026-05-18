@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Login</title>
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+
+    <!-- Bootstrap CSS -->
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"
+      integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T"
+      crossorigin="anonymous"
+    />
+
+    <!-- Fontawesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+      integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <div class="content-container">
+      <header>
+        <img
+          src="./images/parliement-logo-transparent-bg.png"
+          alt="Bangladesh Parliement Logo"
+          class="parliement-logo"
+        />
+      </header>
+      <main class="row align-items-center">
+        <section class="col-md-6 px-0 left-section-container">
+          <div class="vertical-center">
+            <img
+              src="./images/form-header.png"
+              alt="Form Header Image"
+              class="form-header-image mb-0 md:mb-5"
+            />
+            <img
+              src="./images/parliement-image-transparent-bg.png"
+              alt="Bangladesh Parliement Image"
+              class="parliement-image"
+            />
+          </div>
+        </section>
+        <section class="col-md-6 px-0 row mx-0 right-section-container">
+          <div class="offset-md-2 col-md-10 vertical-center px-0">
+            <form>
+              <h2 class="login-heading">প্রবেশ করুন</h2>
+              <div class="input-group">
+                <label for="username">ব্যবহারকারীর নাম</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  id="username"
+                  name="username"
+                  placeholder="ব্যবহারকারীর নাম লিখুন"
+                />
+              </div>
+              <div class="input-group">
+                <label for="password">পাসওয়ার্ড</label>
+                <div class="password-wrapper">
+                  <input
+                    type="password"
+                    class="form-control"
+                    id="password"
+                    name="password"
+                    placeholder="পাসওয়ার্ড লিখুন"
+                  />
+
+                  <i class="fas fa-eye-slash" id="togglePassword"></i>
+                </div>
+              </div>
+              <button type="submit" class="login-button">প্রবেশ করুন</button>
+            </form>
+          </div>
+        </section>
+      </main>
+    </div>
+    <footer>
+      <div class="text-center">
+        <div class="footer-left">
+          <small class="mb-0 copy-right-text">
+            পরিকল্পনা ও বাস্তবায়নে -
+            <a
+              class="org-name"
+              href="https://www.parliament.gov.bd/"
+              target="_blank"
+            >
+              জাতীয় সংসদ সচিবালয়
+            </a>
+          </small>
+        </div>
+        <div class="footer-right">
+          <small class="designed_and_developed">
+            কারিগরি সহায়তায় -
+            <a
+              class="org-name"
+              href="https://www.revesoft.com/"
+              target="_blank"
+            >
+              রিভ সিস্টেমস
+            </a>
+          </small>
+        </div>
+      </div>
+    </footer>
+    <!-- Optional JavaScript -->
+    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+    <script
+      src="https://code.jquery.com/jquery-3.3.1.slim.min.js"
+      integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"
+      integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"
+      integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM"
+      crossorigin="anonymous"
+    ></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const togglePassword = document.querySelector("#togglePassword");
+        const passwordInput = document.querySelector("#password");
+
+        togglePassword.addEventListener("click", function () {
+          const type =
+            passwordInput.getAttribute("type") === "password"
+              ? "text"
+              : "password";
+          passwordInput.setAttribute("type", type);
+          this.classList.toggle("fa-eye");
+          this.classList.toggle("fa-eye-slash");
+        });
+      });
+    </script>
+  </body>
+</html>
