@@ -171,6 +171,15 @@ body {
   transform: translateY(-50%);
 }
 
+.forgot-password-link {
+  color: #fff;
+}
+
+.forgot-password-link:hover {
+  color: #ccc;
+  text-decoration: none;
+}
+
 .login-button {
   background-color: var(--color-yellow);
   border-radius: 6px;
