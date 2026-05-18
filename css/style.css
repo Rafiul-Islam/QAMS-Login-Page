@@ -145,7 +145,7 @@ body {
   border: 1px solid #e5e5e5;
   color: #000000;
   outline: none;
-  padding: 25px 14px 24px 14px;
+  padding: 13px;
   transition: all 0.2s ease;
   width: 100% !important;
 }
@@ -173,6 +173,7 @@ body {
 
 .forgot-password-link {
   color: #fff;
+  text-decoration: none;
 }
 
 .forgot-password-link:hover {
